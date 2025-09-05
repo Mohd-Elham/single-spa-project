@@ -1,0 +1,28 @@
+{
+  "folder-color.pathColors": [
+    {
+      "folderPath": "mfe-two/react-home/",
+      "color": "foldercolorizer.color_00cc99"
+    },
+    {
+      "folderPath": "mfe-two/root-config/",
+      "color": "foldercolorizer.color_33ccff"
+    },
+    {
+      "folderPath": "mfe-two/util-mfe/",
+      "color": "foldercolorizer.color_cc6666"
+    },
+    {
+      "folderPath": "mfe-two/util-mfe-store/",
+      "color": "foldercolorizer.color_996699"
+    },
+    {
+      "folderPath": "mfe-two/util-store-js/",
+      "color": "foldercolorizer.color_cccc99"
+    },
+    {
+      "folderPath": "mfe-two/react-todos/",
+      "color": "foldercolorizer.color_cccccc"
+    }
+  ]
+}

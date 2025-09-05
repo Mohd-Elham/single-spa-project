@@ -1,0 +1,12 @@
+{
+  "name": "mfe-two",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "start": "concurrently -n root,home,todos,utilstore,utiljs -c blue,green,yellow,magenta,cyan \"pnpm --filter root-config start\" \"pnpm --filter react-home start\" \"pnpm --filter react-todos start\" \"pnpm --filter util-mfe-store start\" \"pnpm --filter util-store-js start\""
+  },
+  "devDependencies": {
+    "concurrently": "^9.0.0"
+  }
+}
+  

@@ -1,0 +1,45 @@
+<single-spa-router>
+  <!--
+
+    This is the single-spa Layout Definition for your microfrontends.
+    See https://single-spa.js.org/docs/layout-definition/ for more information.
+
+  -->
+
+  <!-- Example layouts you might find helpful:
+
+  <nav>
+    <application name="@org/navbar"></application>
+  </nav>
+  <route path="settings">
+    <application name="@org/settings"></application>
+  </route>
+
+  -->
+
+  <main>
+    <nav class="bg-blue-500 p-4">
+      <ul class="flex justify-around">
+        <li>
+          <a href="/" class="text-white hover:text-blue-200">Home</a>
+        </li>
+        <li>
+          <a href="/todos" class="text-white hover:text-blue-200">Todos</a>
+          <a href="/counter" class="text-white hover:text-blue-200">Counter</a>
+        </li>
+      </ul>
+    </nav>
+    <route default>
+      <!-- <application name="@single-spa/welcome"></application> -->
+      <!-- <application name="@testing-mfe/util-store-js"></application> -->
+      <application name="@testing-mfe/react-todos"></application>
+      <application name="@testing-mfe/react-home"></application>
+    </route>
+    <route path="todos" loading="loading">
+      <application name="@testing-mfe/react-todos"></application>
+    </route>
+    <route path="counter">
+      <application name="@testing-mfe/react-home"></application>
+    </route>
+  </main>
+</single-spa-router>

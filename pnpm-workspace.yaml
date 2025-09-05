@@ -1,0 +1,6 @@
+packages:
+  - "root-config"
+  - "react-home"
+  - "react-todos"
+  - "util-mfe-store"
+  - "util-store-js"
