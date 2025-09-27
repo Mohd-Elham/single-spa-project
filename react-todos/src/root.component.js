@@ -1,9 +1,12 @@
 import { useState, useEffect } from 'react';
-import { store, addTodo, deleteTodo } from '@testing-mfe/util-store-js';
+import { store, addTodo, deleteTodo, injectStarStyles } from '@testing-mfe/util-store-js';
 
 export default function Root(props) {
   const [todos, setTodos] = useState(store.getState().todos);
   const [inputValue, setInputValue] = useState('');
+
+  injectStarStyles();
+
 
   useEffect(() => {
     const unsubscribe = store.subscribe(() => {
@@ -34,6 +37,7 @@ export default function Root(props) {
 
   return (
     <div className="max-w-md mx-auto mt-8 p-6 bg-white rounded-lg shadow-md">
+      <div className="yellow-star"></div>
       <h1 className="text-2xl font-bold mb-4">Todo List (Redux)</h1>
 
       <div className="flex mb-4">
